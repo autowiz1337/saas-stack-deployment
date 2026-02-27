@@ -1,0 +1,17 @@
+name = "cloudflare-saas-stack"
+compatibility_date = "2026-02-01"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".vercel/output/static"
+
+[placement]
+mode = "smart"
+
+[vars]
+BUN_VERSION = "1.x"
+NODE_VERSION = "20"
+NPM_CONFIG_LEGACY_PEER_DEPS = "true"
+
+[[d1_databases]]
+binding = "DATABASE"
+database_name = "cloudflare-saas-stack-db"
+database_id = "d15bd308-1a3b-4feb-b8df-ce2687d32fb8"
